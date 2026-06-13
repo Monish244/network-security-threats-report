@@ -2,116 +2,130 @@
 
 ## Objective
 
-The objective of this report is to study common network security threats such as DoS attacks, Man-in-the-Middle (MITM) attacks, and spoofing attacks. This report explains how these attacks work, their impact, real-world examples, and preventive measures.
+As the use of the internet continues to grow, protecting computer networks has become more important than ever. Cyber attackers use different methods to disrupt services, steal confidential information, and gain unauthorized access to systems. This report discusses three common network security threats: Denial of Service (DoS) attacks, Man-in-the-Middle (MITM) attacks, and Spoofing attacks. It also explains their working process, impact, real-world examples, and preventive measures.
 
 ---
 
-# 1. Denial of Service (DoS) Attack
+## 1. Denial of Service (DoS) Attack
 
-## Definition
+### Introduction
 
-A Denial of Service (DoS) attack is a cyberattack where an attacker attempts to make a computer system, website, or network unavailable to users by overwhelming it with excessive traffic or requests.
+A Denial of Service (DoS) attack is a cyberattack that aims to make a website, server, or network unavailable to legitimate users. The attacker overwhelms the target with a large number of requests until the system cannot respond properly.
 
-## How It Works
+### How It Works
 
-The attacker sends a massive number of requests to the target server. The server becomes overloaded and cannot respond to legitimate users.
+In a DoS attack, a single source sends excessive traffic to a target server. The server's resources, such as bandwidth, memory, or processing power, become exhausted, causing the service to slow down or completely stop working. When multiple compromised devices are involved, it is known as a Distributed Denial of Service (DDoS) attack.
 
-## Impact
+### Impact
 
-- Website downtime
-- Loss of business operations
-- Slow network performance
-- Financial losses
+A successful DoS attack can lead to several problems, including:
 
-## Real-World Example
+* Website or application downtime
+* Loss of business revenue
+* Poor user experience
+* Increased recovery and maintenance costs
 
-In 2016, the Dyn DNS attack disrupted major websites such as Twitter, Netflix, and GitHub using a massive DDoS attack.
+### Real-World Example
 
-## Prevention Methods
+One of the most well-known incidents occurred in 2016 when the Dyn DNS service was targeted by a massive DDoS attack. Many popular websites, including Twitter, Netflix, and GitHub, became inaccessible for several hours.
 
-- Use firewalls
-- Implement rate limiting
-- Use DDoS protection services
-- Monitor unusual traffic activity
+### Prevention Methods
 
----
+Organizations can reduce the risk of DoS attacks by:
 
-# 2. Man-in-the-Middle (MITM) Attack
-
-## Definition
-
-A Man-in-the-Middle attack occurs when an attacker secretly intercepts communication between two parties.
-
-## How It Works
-
-The attacker positions themselves between the victim and the server and captures or modifies transmitted data.
-
-## Impact
-
-- Data theft
-- Password compromise
-- Financial fraud
-- Session hijacking
-
-## Real-World Example
-
-Attackers on public Wi-Fi networks can intercept login credentials when users access insecure websites.
-
-## Prevention Methods
-
-- Use HTTPS websites
-- Enable VPN
-- Avoid public unsecured Wi-Fi
-- Use encryption protocols
+* Installing and maintaining firewalls
+* Applying rate limiting to network requests
+* Using DDoS protection services
+* Monitoring network traffic for unusual activity
 
 ---
 
-# 3. Spoofing Attack
+## 2. Man-in-the-Middle (MITM) Attack
 
-## Definition
+### Introduction
 
-Spoofing is a cyberattack where attackers disguise themselves as a trusted source.
+A Man-in-the-Middle (MITM) attack occurs when an attacker secretly intercepts communication between two parties. The attacker may monitor, steal, or even modify the exchanged information without the knowledge of either side.
 
-## Types of Spoofing
+### How It Works
 
-- IP Spoofing
-- Email Spoofing
-- DNS Spoofing
-- ARP Spoofing
+The attacker places themselves between a user and the destination system. As data travels through the network, the attacker captures sensitive information such as usernames, passwords, banking details, or personal messages.
 
-## How It Works
+### Impact
 
-Attackers forge identity information to trick users or systems into trusting malicious traffic.
+MITM attacks can result in:
 
-## Impact
+* Theft of confidential information
+* Unauthorized access to accounts
+* Financial fraud
+* Session hijacking and data manipulation
 
-- Identity theft
-- Malware distribution
-- Unauthorized access
-- Phishing attacks
+### Real-World Example
 
-## Real-World Example
+Public Wi-Fi networks are common targets for MITM attacks. If users connect to an unsecured network and access websites without proper encryption, attackers on the same network may intercept their login credentials or personal information.
 
-Email spoofing is commonly used in phishing scams where attackers impersonate banks or companies.
+### Prevention Methods
 
-## Prevention Methods
+The following practices help protect against MITM attacks:
 
-- Use email filtering
-- Enable multi-factor authentication
-- Use secure DNS
-- Verify sender identity
+* Access websites that use HTTPS
+* Use a Virtual Private Network (VPN)
+* Avoid connecting to unsecured public Wi-Fi networks
+* Implement strong encryption and secure communication protocols
 
 ---
 
-# Conclusion
+## 3. Spoofing Attack
 
-Network security threats continue to evolve and pose serious risks to organizations and individuals. Understanding common attacks such as DoS, MITM, and spoofing helps improve cybersecurity awareness and defensive strategies. Implementing proper security controls and monitoring systems can significantly reduce the risk of cyberattacks.
+### Introduction
+
+Spoofing is a technique in which attackers disguise themselves as a trusted person, device, or organization to deceive users or computer systems.
+
+### Common Types of Spoofing
+
+Some widely used spoofing methods include:
+
+* IP Spoofing
+* Email Spoofing
+* DNS Spoofing
+* ARP Spoofing
+
+### How It Works
+
+Attackers manipulate identity-related information, such as email addresses or IP addresses, to make malicious communication appear legitimate. This often tricks victims into sharing sensitive information or downloading harmful files.
+
+### Impact
+
+Spoofing attacks can cause:
+
+* Identity theft
+* Malware infections
+* Unauthorized system access
+* Financial losses through phishing scams
+
+### Real-World Example
+
+Email spoofing is frequently used in phishing attacks. Criminals may send emails that appear to come from a bank or a trusted company, encouraging users to click fraudulent links or provide personal information.
+
+### Prevention Methods
+
+Effective ways to prevent spoofing attacks include:
+
+* Using advanced email filtering systems
+* Enabling multi-factor authentication (MFA)
+* Securing DNS infrastructure
+* Verifying the authenticity of emails and messages before responding
 
 ---
 
-# References
+## Conclusion
 
-1. https://owasp.org
-2. https://www.cisco.com
-3. https://www.kaspersky.com
-4. https://www.cloudflare.com
+Network security threats continue to evolve as technology advances. DoS attacks can interrupt online services, MITM attacks can expose sensitive information, and spoofing attacks can deceive users into revealing confidential data. Understanding these threats and adopting appropriate security measures can significantly reduce risks. Organizations and individuals should combine technical solutions with cybersecurity awareness to maintain a safer digital environment.
+
+---
+
+## References
+
+1. OWASP Foundation - https://owasp.org
+2. Cisco - https://www.cisco.com
+3. Kaspersky - https://www.kaspersky.com
+4. Cloudflare - https://www.cloudflare.com
