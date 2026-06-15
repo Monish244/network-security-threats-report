@@ -2,7 +2,11 @@
 
 ## Objective
 
-As the use of the internet continues to grow, protecting computer networks has become more important than ever. Cyber attackers use different methods to disrupt services, steal confidential information, and gain unauthorized access to systems. This report discusses three common network security threats: Denial of Service (DoS) attacks, Man-in-the-Middle (MITM) attacks, and Spoofing attacks. It also explains their working process, impact, real-world examples, and preventive measures.
+As the use of the internet continues to grow, protecting computer networks has become more important than ever. Cyber attackers use different methods to disrupt services, steal confidential information, and gain unauthorized access to systems. This report discusses three common network security threats:
+![Network Security Overview](images/network-security-overview.jpeg)
+
+*Figure 1: Major Components of Network Security*
+Denial of Service (DoS) attacks, Man-in-the-Middle (MITM) attacks, and Spoofing attacks. It also explains their working process, impact, real-world examples, and preventive measures.
 
 ---
 
@@ -15,6 +19,9 @@ A Denial of Service (DoS) attack is a cyberattack that aims to make a website, s
 ### How It Works
 
 In a DoS attack, a single source sends excessive traffic to a target server. The server's resources, such as bandwidth, memory, or processing power, become exhausted, causing the service to slow down or completely stop working. When multiple compromised devices are involved, it is known as a Distributed Denial of Service (DDoS) attack.
+![Denial of Service Attack](images/dos-attack.jpeg)
+
+*Figure 2: Working of a Denial of Service (DoS) Attack*
 
 ### Impact
 
@@ -49,7 +56,9 @@ A Man-in-the-Middle (MITM) attack occurs when an attacker secretly intercepts co
 ### How It Works
 
 The attacker places themselves between a user and the destination system. As data travels through the network, the attacker captures sensitive information such as usernames, passwords, banking details, or personal messages.
+![Man-in-the-Middle Attack](images/mitm-attack.jpeg)
 
+*Figure 3: Working of a Man-in-the-Middle (MITM) Attack*
 ### Impact
 
 MITM attacks can result in:
@@ -92,6 +101,9 @@ Some widely used spoofing methods include:
 ### How It Works
 
 Attackers manipulate identity-related information, such as email addresses or IP addresses, to make malicious communication appear legitimate. This often tricks victims into sharing sensitive information or downloading harmful files.
+![Spoofing Attack](images/spoofing-attack.jpeg)
+
+*Figure 4: Working of a Spoofing Attack*
 
 ### Impact
 
